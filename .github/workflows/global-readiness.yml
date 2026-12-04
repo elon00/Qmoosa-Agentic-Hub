@@ -97,7 +97,7 @@ jobs:
       - uses: actions/setup-node@v4
         if: ${{ needs.detect-stacks.outputs.has_node == 'true' }}
         with:
-          node-version: "20"
+          node-version: "22"
       - name: Node Tests
         if: ${{ needs.detect-stacks.outputs.has_node == 'true' }}
         run: |
