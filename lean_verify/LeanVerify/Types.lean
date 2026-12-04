@@ -1,12 +1,5 @@
 namespace LeanVerify
-
-structure Wallet where
-  balance : Nat
-  deriving Repr, DecidableEq
-
-structure ProtocolState where
-  totalSupply : Nat
-  vaultBalance : Nat
-  deriving Repr, DecidableEq
-
+def treasuryFeeBps : Nat := 250
+def x402ProtocolFeeBps : Nat := 100
+def bpsDenominator : Nat := 10000
 end LeanVerify
