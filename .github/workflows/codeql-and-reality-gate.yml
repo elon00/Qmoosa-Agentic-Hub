@@ -70,11 +70,11 @@ jobs:
       - uses: actions/setup-node@v4
         if: ${{ hashFiles('package.json') != '' }}
         with:
-          node-version: "20"
+          node-version: "22"
       - name: Node / Web3 Tests
         if: ${{ hashFiles('package.json') != '' }}
         run: |
-          npm ci
+          npm ci --legacy-peer-deps || npm ci
           npm test
       - uses: dtolnay/rust-toolchain@stable
         if: ${{ hashFiles('Cargo.toml', 'program/Cargo.toml') != '' }}

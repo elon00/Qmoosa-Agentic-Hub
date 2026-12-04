@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms x402_no_double_settlement
+#print axioms qdot_paused_blocks_transfer
+#print axioms buy_preserves_launchpad_cap
+#print axioms x402_fee_split_exact
+#print axioms qdot_transfer_conserves_balance
+end LeanVerify
