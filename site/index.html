@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Qmoosa-Agentic-Hub — Autonomous MCP Multi-Chain Tool Orchestrator</title>
+  <meta name="description" content="Deterministic, least-privilege MCP tool execution and simulation workflows across Ethereum Sepolia, Mezo Matsnet, and Arbitrum Sepolia." />
+  <style>
+    :root { --bg:#090d16; --card:#111827; --border:#1f2937; --text:#e5e7eb; --muted:#9ca3af; --accent:#22d3ee; --ok:#34d399; }
+    * { box-sizing: border-box; }
+    body { margin:0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background:var(--bg); color:var(--text); line-height:1.6; }
+    .wrap { max-width: 960px; margin: 0 auto; padding: 3rem 1.25rem; }
+    header { margin-bottom: 2.5rem; }
+    .badge { display:inline-block; padding:.25rem .65rem; border:1px solid var(--border); border-radius:999px; font-size:.8rem; color:var(--accent); background:rgba(34,211,238,.08); margin-bottom:1rem; }
+    h1 { font-size: clamp(1.9rem, 4vw, 2.7rem); margin:0 0 .75rem; letter-spacing:-.02em; }
+    p.lead { color:var(--muted); font-size:1.08rem; max-width:68ch; margin:0 0 1.5rem; }
+    .actions { display:flex; flex-wrap:wrap; gap:.75rem; }
+    a.btn { text-decoration:none; padding:.6rem 1.1rem; border-radius:.5rem; font-weight:600; font-size:.92rem; border:1px solid var(--border); color:var(--text); background:var(--card); }
+    a.btn.primary { background:var(--accent); color:#041016; border-color:var(--accent); }
+    .grid { display:grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap:1rem; margin:2rem 0; }
+    .card { background:var(--card); border:1px solid var(--border); border-radius:.75rem; padding:1.25rem; }
+    .card h2 { font-size:1.05rem; margin:0 0 .4rem; }
+    .card p { margin:0; color:var(--muted); font-size:.93rem; }
+    table { width:100%; border-collapse:collapse; background:var(--card); border:1px solid var(--border); border-radius:.75rem; overflow:hidden; margin:1.5rem 0; font-size:.92rem; }
+    th, td { text-align:left; padding:.75rem 1rem; border-bottom:1px solid var(--border); }
+    th { color:var(--muted); font-weight:600; background:#0d1422; }
+    tr:last-child td { border-bottom:none; }
+    code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size:.88em; color:var(--accent); }
+    pre { background:#060910; border:1px solid var(--border); border-radius:.6rem; padding:1rem; overflow-x:auto; color:var(--ok); }
+    footer { margin-top:3rem; padding-top:1.25rem; border-top:1px solid var(--border); color:var(--muted); font-size:.85rem; }
+    footer a { color:var(--accent); text-decoration:none; }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <header>
+      <span class="badge">Research Prototype · Lean 4.37.1 Verified</span>
+      <h1>Qmoosa-Agentic-Hub</h1>
+      <p class="lead">Autonomous Model Context Protocol (MCP) multi-chain tool orchestrator providing deterministic, least-privilege tool execution and sandbox simulation across testnets.</p>
+      <div class="actions">
+        <a class="btn primary" href="https://github.com/elon00/Qmoosa-Agentic-Hub">View Repository</a>
+        <a class="btn" href="https://github.com/elon00/Qmoosa-Agentic-Hub/actions">CI Workflows</a>
+        <a class="btn" href="https://github.com/elon00/Qmoosa-Agentic-Hub/blob/main/SECURITY.md">Security Policy</a>
+      </div>
+    </header>
+
+    <section class="grid">
+      <div class="card">
+        <h2>Ethereum Sepolia (11155111)</h2>
+        <p>Governance and Timelock read-only queries with explicit permission boundaries.</p>
+      </div>
+      <div class="card">
+        <h2>Mezo Matsnet (31611)</h2>
+        <p>Bitcoin L2 settlement anchor routing inside isolated sandbox simulation flows.</p>
+      </div>
+      <div class="card">
+        <h2>Arbitrum Sepolia (421614)</h2>
+        <p>High-throughput token protocol routing and x402 Bazaar flow verification.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Supported Tool Matrix</h2>
+      <table>
+        <thead>
+          <tr><th>Tool Name</th><th>Parameters</th><th>Target Networks</th><th>Security Policy</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><code>query_contract_state</code></td><td><code>chain_id</code>, <code>contract_address</code></td><td>11155111, 31611, 421614</td><td>Read-Only</td></tr>
+          <tr><td><code>simulate_settlement</code></td><td><code>chain_id</code>, <code>intent_hash</code></td><td>31611, 421614</td><td>Sandbox Simulation</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>Quickstart</h2>
+      <pre><code>python scripts/simulate_mcp_dispatch.py
+npm run test:pqc
+npm run test:x402</code></pre>
+    </section>
+
+    <section class="card">
+      <h2>Verification Scope Note</h2>
+      <p>Automated CI checks, Lean 4.37.1 models (<code>0</code> <code>sorry</code>s), and REA v2.1 / RSI v2 static checks validate code structure and modeled invariants. They do not substitute for independent third-party smart-contract or cryptographic audits.</p>
+    </section>
+
+    <footer>
+      Maintained by <a href="https://github.com/elon00">Martin Luther (@elon00)</a> · Licensed under Apache-2.0.
+    </footer>
+  </main>
+</body>
+</html>
